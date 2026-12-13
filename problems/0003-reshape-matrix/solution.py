@@ -6,4 +6,3 @@ def reshape_matrix(a, new_shape):
     except ValueError:
         return []
     
-    return reshaped_matrix
