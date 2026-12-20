@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T17:06:48.835Z",
+  "generated_at": "2026-12-20T17:25:51.927Z",
   "items": {
     "problem:3": {
       "kind": "problem",
@@ -83,6 +83,17 @@
       "path": "math/0961-limits-of-0-0-forms-and-l-h-pital-s-rule",
       "first_solved_at": "2026-12-20T17:06:48.159Z",
       "last_pushed_at": "2026-12-20T17:06:48.159Z"
+    },
+    "math:16": {
+      "kind": "math",
+      "id": "16",
+      "title": "Eigendecomposition and SVD",
+      "difficulty": "hard",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/math-problems/16",
+      "path": "math/0016-eigendecomposition-and-svd",
+      "first_solved_at": "2026-12-20T17:25:51.246Z",
+      "last_pushed_at": "2026-12-20T17:25:51.246Z"
     }
   }
 }
