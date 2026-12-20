@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T17:25:51.927Z",
+  "generated_at": "2026-12-20T17:26:46.787Z",
   "items": {
     "problem:3": {
       "kind": "problem",
@@ -94,6 +94,17 @@
       "path": "math/0016-eigendecomposition-and-svd",
       "first_solved_at": "2026-12-20T17:25:51.246Z",
       "last_pushed_at": "2026-12-20T17:25:51.246Z"
+    },
+    "math:50": {
+      "kind": "math",
+      "id": "50",
+      "title": "Positive Definite Matrices and Quadratic Forms",
+      "difficulty": "medium",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/math-problems/50",
+      "path": "math/0050-positive-definite-matrices-and-quadratic-forms",
+      "first_solved_at": "2026-12-20T17:26:46.097Z",
+      "last_pushed_at": "2026-12-20T17:26:46.097Z"
     }
   }
 }
