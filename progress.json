@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T05:53:05.147Z",
+  "generated_at": "2026-12-20T17:06:48.835Z",
   "items": {
     "problem:3": {
       "kind": "problem",
@@ -72,6 +72,17 @@
       "path": "math/0032-softmax-and-cross-entropy",
       "first_solved_at": "2026-12-18T05:53:02.336Z",
       "last_pushed_at": "2026-12-18T05:53:02.336Z"
+    },
+    "math:961": {
+      "kind": "math",
+      "id": "961",
+      "title": "Limits of 0/0 Forms and L'Hôpital's Rule",
+      "difficulty": "medium",
+      "category": "Calculus for Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/961",
+      "path": "math/0961-limits-of-0-0-forms-and-l-h-pital-s-rule",
+      "first_solved_at": "2026-12-20T17:06:48.159Z",
+      "last_pushed_at": "2026-12-20T17:06:48.159Z"
     }
   }
 }
