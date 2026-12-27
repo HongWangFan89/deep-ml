@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T17:26:46.787Z",
+  "generated_at": "2026-12-27T02:46:54.850Z",
   "items": {
     "problem:3": {
       "kind": "problem",
@@ -105,6 +105,17 @@
       "path": "math/0050-positive-definite-matrices-and-quadratic-forms",
       "first_solved_at": "2026-12-20T17:26:46.097Z",
       "last_pushed_at": "2026-12-20T17:26:46.097Z"
+    },
+    "math:962": {
+      "kind": "math",
+      "id": "962",
+      "title": "Logarithm Basics for ML: Exponents, Rules and Log-Probabilities",
+      "difficulty": "easy",
+      "category": "Probability and Statistics for Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/962",
+      "path": "math/0962-logarithm-basics-for-ml-exponents-rules-and-log-probabilities",
+      "first_solved_at": "2026-12-27T02:46:53.974Z",
+      "last_pushed_at": "2026-12-27T02:46:53.974Z"
     }
   }
 }

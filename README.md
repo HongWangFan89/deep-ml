@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**9** solved · 3 problems · 0 labs · 6 math · 0 intuition
+**10** solved · 3 problems · 0 labs · 7 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -21,6 +21,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
 | [Gradient Descent Updates](https://www.deep-ml.com/math-problems/5) | easy | 2026-12-16 | [solution](math/0005-gradient-descent-updates) |
+| [Logarithm Basics for ML: Exponents, Rules and Log-Probabilities](https://www.deep-ml.com/math-problems/962) | easy | 2026-12-27 | [solution](math/0962-logarithm-basics-for-ml-exponents-rules-and-log-probabilities) |
 | [Information Theory: Entropy](https://www.deep-ml.com/math-problems/24) | medium | 2026-12-16 | [solution](math/0024-information-theory-entropy) |
 | [Limits of 0/0 Forms and L'Hôpital's Rule](https://www.deep-ml.com/math-problems/961) | medium | 2026-12-20 | [solution](math/0961-limits-of-0-0-forms-and-l-h-pital-s-rule) |
 | [Positive Definite Matrices and Quadratic Forms](https://www.deep-ml.com/math-problems/50) | medium | 2026-12-20 | [solution](math/0050-positive-definite-matrices-and-quadratic-forms) |
