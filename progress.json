@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T02:46:54.850Z",
+  "generated_at": "2026-12-28T18:12:56.644Z",
   "items": {
     "problem:3": {
       "kind": "problem",
@@ -116,6 +116,19 @@
       "path": "math/0962-logarithm-basics-for-ml-exponents-rules-and-log-probabilities",
       "first_solved_at": "2026-12-27T02:46:53.974Z",
       "last_pushed_at": "2026-12-27T02:46:53.974Z"
+    },
+    "intuition:as-the-crow-flies": {
+      "kind": "intuition",
+      "id": "as-the-crow-flies",
+      "title": "As the crow flies",
+      "difficulty": "easy",
+      "category": "How far apart",
+      "url": "https://www.deep-ml.com/intuition/as-the-crow-flies",
+      "path": "intuition/as-the-crow-flies-as-the-crow-flies",
+      "first_solved_at": "2026-12-28T18:12:55.833Z",
+      "last_pushed_at": "2026-12-28T18:12:55.833Z",
+      "language": "python",
+      "lines": 5
     }
   }
 }

@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**10** solved · 3 problems · 0 labs · 7 math · 0 intuition
+**11** solved · 3 problems · 0 labs · 7 math · 1 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -27,6 +27,12 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Positive Definite Matrices and Quadratic Forms](https://www.deep-ml.com/math-problems/50) | medium | 2026-12-20 | [solution](math/0050-positive-definite-matrices-and-quadratic-forms) |
 | [Softmax and Cross-Entropy](https://www.deep-ml.com/math-problems/32) | medium | 2026-12-18 | [solution](math/0032-softmax-and-cross-entropy) |
 | [Eigendecomposition and SVD](https://www.deep-ml.com/math-problems/16) | hard | 2026-12-20 | [solution](math/0016-eigendecomposition-and-svd) |
+
+## Intuition
+
+| | Difficulty | Solved | |
+| --- | --- | --- | --- |
+| [As the crow flies](https://www.deep-ml.com/intuition/as-the-crow-flies) | easy | 2026-12-28 | [solution](intuition/as-the-crow-flies-as-the-crow-flies) |
 
 ---
 
