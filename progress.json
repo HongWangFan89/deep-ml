@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T01:17:20.679Z",
+  "generated_at": "2026-12-30T01:18:47.838Z",
   "items": {
     "problem:3": {
       "kind": "problem",
@@ -140,6 +140,17 @@
       "path": "math/0025-kl-divergence",
       "first_solved_at": "2026-12-30T01:17:19.985Z",
       "last_pushed_at": "2026-12-30T01:17:19.985Z"
+    },
+    "math:35": {
+      "kind": "math",
+      "id": "35",
+      "title": "Matrix Calculus Identities",
+      "difficulty": "medium",
+      "category": "Calculus for Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/35",
+      "path": "math/0035-matrix-calculus-identities",
+      "first_solved_at": "2026-12-30T01:18:47.226Z",
+      "last_pushed_at": "2026-12-30T01:18:47.226Z"
     }
   }
 }

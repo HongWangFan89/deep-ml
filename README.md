@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**12** solved · 3 problems · 0 labs · 8 math · 1 intuition
+**13** solved · 3 problems · 0 labs · 9 math · 1 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -24,6 +24,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Logarithm Basics for ML: Exponents, Rules and Log-Probabilities](https://www.deep-ml.com/math-problems/962) | easy | 2026-12-27 | [solution](math/0962-logarithm-basics-for-ml-exponents-rules-and-log-probabilities) |
 | [Information Theory: Entropy](https://www.deep-ml.com/math-problems/24) | medium | 2026-12-16 | [solution](math/0024-information-theory-entropy) |
 | [Limits of 0/0 Forms and L'Hôpital's Rule](https://www.deep-ml.com/math-problems/961) | medium | 2026-12-20 | [solution](math/0961-limits-of-0-0-forms-and-l-h-pital-s-rule) |
+| [Matrix Calculus Identities](https://www.deep-ml.com/math-problems/35) | medium | 2026-12-30 | [solution](math/0035-matrix-calculus-identities) |
 | [Positive Definite Matrices and Quadratic Forms](https://www.deep-ml.com/math-problems/50) | medium | 2026-12-20 | [solution](math/0050-positive-definite-matrices-and-quadratic-forms) |
 | [Softmax and Cross-Entropy](https://www.deep-ml.com/math-problems/32) | medium | 2026-12-18 | [solution](math/0032-softmax-and-cross-entropy) |
 | [Eigendecomposition and SVD](https://www.deep-ml.com/math-problems/16) | hard | 2026-12-20 | [solution](math/0016-eigendecomposition-and-svd) |
