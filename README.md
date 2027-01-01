@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**13** solved · 3 problems · 0 labs · 9 math · 1 intuition
+**14** solved · 3 problems · 0 labs · 10 math · 1 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -26,6 +26,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Limits of 0/0 Forms and L'Hôpital's Rule](https://www.deep-ml.com/math-problems/961) | medium | 2026-12-20 | [solution](math/0961-limits-of-0-0-forms-and-l-h-pital-s-rule) |
 | [Matrix Calculus Identities](https://www.deep-ml.com/math-problems/35) | medium | 2026-12-30 | [solution](math/0035-matrix-calculus-identities) |
 | [Positive Definite Matrices and Quadratic Forms](https://www.deep-ml.com/math-problems/50) | medium | 2026-12-20 | [solution](math/0050-positive-definite-matrices-and-quadratic-forms) |
+| [Regularization and Generalization](https://www.deep-ml.com/math-problems/31) | medium | 2027-01-01 | [solution](math/0031-regularization-and-generalization) |
 | [Softmax and Cross-Entropy](https://www.deep-ml.com/math-problems/32) | medium | 2026-12-18 | [solution](math/0032-softmax-and-cross-entropy) |
 | [Eigendecomposition and SVD](https://www.deep-ml.com/math-problems/16) | hard | 2026-12-20 | [solution](math/0016-eigendecomposition-and-svd) |
 | [KL Divergence](https://www.deep-ml.com/math-problems/25) | hard | 2026-12-30 | [solution](math/0025-kl-divergence) |

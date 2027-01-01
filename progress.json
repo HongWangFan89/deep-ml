@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T01:18:47.838Z",
+  "generated_at": "2027-01-01T03:02:25.901Z",
   "items": {
     "problem:3": {
       "kind": "problem",
@@ -151,6 +151,17 @@
       "path": "math/0035-matrix-calculus-identities",
       "first_solved_at": "2026-12-30T01:18:47.226Z",
       "last_pushed_at": "2026-12-30T01:18:47.226Z"
+    },
+    "math:31": {
+      "kind": "math",
+      "id": "31",
+      "title": "Regularization and Generalization",
+      "difficulty": "medium",
+      "category": "Bias-variance and L2 penalty",
+      "url": "https://www.deep-ml.com/math-problems/31",
+      "path": "math/0031-regularization-and-generalization",
+      "first_solved_at": "2027-01-01T03:02:24.434Z",
+      "last_pushed_at": "2027-01-01T03:02:24.434Z"
     }
   }
 }
